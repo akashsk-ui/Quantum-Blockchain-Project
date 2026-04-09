@@ -14,8 +14,8 @@ const ENCRYPTION_KEY = crypto
   .digest();
 const IV_LENGTH = 12;
 const AUTH_TOKEN_SECRET = process.env.AUTH_TOKEN_SECRET || "change-this-auth-secret";
-const DEMO_EMAIL = "ajithsaish345@gmail.com";
-const DEMO_PASSWORD = "Ajith@123";
+const DEMO_EMAIL = "akashsk@gmail.com";
+const DEMO_PASSWORD = "Akash@123";
 
 // ================= BLOCKCHAIN =================
 let blockchain = [];
